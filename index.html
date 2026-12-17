@@ -2,219 +2,302 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sinoor Studios · TikTok videos for halal restaurants</title>
 <meta name="description" content="Sinoor Studios films, edits and posts short videos for halal restaurants and Muslim-owned businesses in Birmingham and London. No music, no clickbait, nothing that compromises your deen.">
 <meta property="og:title" content="Sinoor Studios · TikTok videos for halal restaurants">
-<meta property="og:description" content="832K views across 5 restaurant videos. Plans, prices and how it works.">
+<meta property="og:description" content="832K views across 5 restaurant videos. Halal-first content, filmed on site.">
 <meta property="og:image" content="https://sinoorstudios.com/work/gansu.jpg">
 <meta property="og:url" content="https://sinoorstudios.com/">
 <meta name="theme-color" content="#171310">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#120f0c);--ink:light-dark(#171310,#f1e8de);--mute:light-dark(#6c6158,#a99a8b);--line:light-dark(#e9e0d6,#2c241d);--card:light-dark(#fff,#1b1612);--sand:#cbac90;--maroon:light-dark(#671c1c,#d3a183);--onm:light-dark(#fff,#171310);--dark:#171310}
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#120f0c);--ink:light-dark(#171310,#f1e8de);--mute:light-dark(#6c6158,#a99a8b);--line:light-dark(#e9e0d6,#2c241d);--card:light-dark(#fff,#1b1612);--sand:#cbac90;--maroon:light-dark(#671c1c,#d3a183);--onm:light-dark(#fff,#171310);--dark:#171310;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img,video{max-width:100%;display:block}
 a{color:inherit}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
-.in{max-width:1120px;margin:0 auto}
-h1,h2,h3{font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0}
-h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px;max-width:20ch}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.in{max-width:1140px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.04;letter-spacing:-.025em;margin:0}
+h2{font-size:clamp(32px,4.8vw,52px);margin-bottom:14px;max-width:18ch}
+.it{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--maroon)}
 p{margin:0}
-.kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);margin-bottom:12px;display:flex;gap:10px;align-items:center}
-.kick i{font-style:normal;opacity:.6}
-.lead{color:var(--mute);max-width:60ch;margin-bottom:30px;font-size:17.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;background:var(--maroon);color:var(--onm);font-weight:700;text-decoration:none;border:0}
-.btn.ghost{background:none;color:inherit;border:1.5px solid currentColor;opacity:.9}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin-bottom:14px}
+.lead{color:var(--mute);max-width:58ch;margin-bottom:34px;font-size:clamp(16.5px,1.6vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;background:var(--maroon);color:var(--onm);font-weight:700;text-decoration:none;border:0;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn .ar{transition:transform .25s var(--ease)}.btn:hover .ar{transform:translateX(3px)}
+.btn.ghost{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.on{opacity:1;transform:none}
+
 /* nav */
-nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--dark) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#f1e8de;border-bottom:1px solid #2c241d}
-nav .in{display:flex;align-items:center;gap:20px;height:62px}
-nav .logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;margin-right:auto}
+nav{position:fixed;inset:0 0 auto;z-index:20;color:#f1e8de;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent;padding-top:env(safe-area-inset-top,0px)}
+nav.solid{background:rgba(23,19,16,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:#2c241d}
+nav .in{display:flex;align-items:center;gap:22px;height:66px;padding-inline:max(5vw,18px)}
+nav .logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;margin-right:auto;font-size:17px}
 nav .logo img{width:34px;height:34px;border-radius:50%}
-nav .links{display:flex;gap:22px;font-size:15px}
-nav .links a{text-decoration:none;color:#c9b9a8}nav .links a:hover{color:#f1e8de}
-nav .btn{min-height:40px;padding:0 16px;font-size:15px;background:var(--sand);color:#171310}
+nav .links{display:flex;gap:26px;font-size:15px}
+nav .links a{text-decoration:none;color:#c9b9a8;transition:color .2s}nav .links a:hover{color:#fff}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--sand);color:#171310}
+
 /* hero */
-.hero{background:var(--dark);color:#f1e8de;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px));padding-block:clamp(48px,8vw,110px) clamp(36px,5vw,64px)}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(38px,6.2vw,70px);max-width:14ch}
-.hero h1 em{font-style:normal;color:var(--sand)}
-.hero .sub{color:#c9b9a8;font-size:clamp(17px,2vw,20px);margin:20px 0 30px;max-width:50ch}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.hero{position:relative;background:var(--dark);color:#f1e8de;overflow:hidden;padding:calc(110px + env(safe-area-inset-top,0px)) max(5vw,18px) clamp(44px,6vw,80px)}
+.hero::before{content:"";position:absolute;width:70vw;height:70vw;max-width:900px;max-height:900px;right:-20vw;top:-30vw;background:radial-gradient(closest-side,rgba(203,172,144,.18),transparent);pointer-events:none}
+.hero .grid{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #3a3029;border-radius:999px;padding:6px 14px 6px 8px;font-size:13.5px;color:#c9b9a8;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#7bd389;box-shadow:0 0 0 0 rgba(123,211,137,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(123,211,137,0)}100%{box-shadow:0 0 0 0 rgba(123,211,137,0)}}
+.hero h1{font-size:clamp(42px,7vw,84px);max-width:13ch}
+.hero h1 .it{color:var(--sand)}
+.hero .sub{color:#c9b9a8;font-size:clamp(17px,1.9vw,20px);margin:22px 0 32px;max-width:48ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn{background:var(--sand);color:#171310}
-.stack{position:relative;height:min(520px,62vw);max-width:420px;justify-self:end;width:100%}
-.stack a{position:absolute;width:56%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);border:1px solid #3a3029}
-.stack a img{width:100%;height:100%;object-fit:cover}
-.stack a:nth-child(1){left:0;top:8%;transform:rotate(-6deg)}
-.stack a:nth-child(2){right:0;top:0;transform:rotate(5deg);z-index:2}
-.stack span{position:absolute;left:10px;bottom:10px;background:rgba(23,19,16,.85);color:#f1e8de;font-size:13px;font-weight:700;padding:4px 10px;border-radius:20px}
-.ticker{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid #3a3029;margin-top:clamp(36px,5vw,60px);padding-top:26px}
-.ticker b{display:block;font-size:clamp(30px,4.6vw,50px);font-weight:800;line-height:1;color:var(--sand);letter-spacing:-.02em}
+.hero .btn.ghost{background:none;color:#f1e8de}
+.stack{position:relative;height:clamp(400px,46vw,560px);width:100%;max-width:440px;justify-self:end}
+.phone{position:absolute;width:58%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55);border:1px solid #3a3029;background:#241d18;text-decoration:none}
+.phone video,.phone img{width:100%;height:100%;object-fit:cover}
+.phone span{position:absolute;left:10px;bottom:10px;background:rgba(23,19,16,.85);color:#f1e8de;font-size:13px;font-weight:700;padding:5px 11px;border-radius:999px}
+.phone.a{left:0;top:9%;--r:-6deg;transform:rotate(var(--r));animation:float 7s ease-in-out infinite}
+.phone.b{right:0;top:0;--r:5deg;transform:rotate(var(--r));z-index:2;animation:float 7s ease-in-out -3.5s infinite}
+@keyframes float{50%{transform:rotate(var(--r)) translateY(-12px)}}
+.ticker{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-top:1px solid #3a3029;margin-top:clamp(40px,5vw,64px);padding-top:28px}
+.ticker b{display:block;font-size:clamp(32px,4.6vw,52px);font-weight:800;line-height:1;color:var(--sand);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .ticker span{font-size:14px;color:#b9a896;display:block;margin-top:8px;max-width:22ch}
+
+/* marquee */
+.mq{background:var(--maroon);color:var(--onm);overflow:hidden;white-space:nowrap;padding:15px 0;font-weight:700;font-size:15.5px;letter-spacing:.01em}
+.mq .track{display:inline-flex;gap:40px;padding-right:40px;animation:mq 34s linear infinite}
+.mq span::after{content:"✦";margin-left:40px;opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 22px;text-align:center;transition:transform .3s var(--ease),border-color .3s}
+.num:hover{transform:translateY(-4px);border-color:var(--sand)}
+.num b{display:block;font-size:clamp(36px,4.4vw,54px);font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.num b em{font-style:normal;color:var(--maroon)}
+.num strong{display:block;margin-top:10px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.num small{display:block;color:var(--mute);font-size:13.5px;margin-top:4px}
+
 /* work */
 .vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .v{text-decoration:none;display:block}
-.v .th{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--line)}
-.v .th img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
-.v:hover .th img{transform:scale(1.04)}
-.v .views{position:absolute;left:10px;top:10px;background:rgba(23,19,16,.85);color:#f1e8de;font-weight:800;font-size:14px;padding:4px 10px;border-radius:20px}
-.v .play{position:absolute;inset:auto 10px 10px auto;width:40px;height:40px;border-radius:50%;background:rgba(241,232,222,.92);display:grid;place-items:center}
-.v .play::before{content:"";border-left:13px solid #171310;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
-.v b{display:block;margin-top:12px;font-size:17px}.v small{color:var(--mute);font-size:14px}
+.v .th{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--line);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.v:hover .th{transform:translateY(-6px);box-shadow:0 24px 40px rgba(0,0,0,.22)}
+.v .th video,.v .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v .th::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.v .views{position:absolute;left:10px;top:10px;z-index:1;background:rgba(23,19,16,.85);color:#f1e8de;font-weight:800;font-size:13.5px;padding:5px 11px;border-radius:999px}
+.v .cap{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;color:#fff}
+.v .cap small{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--sand);font-weight:700}
+.v .cap b{font-size:17px}
 .note{color:var(--mute);font-size:13.5px;margin-top:18px}
-.names{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.names span{border:1px solid var(--line);border-radius:30px;padding:7px 14px;font-size:14.5px;background:var(--card)}
-.names span small{color:var(--mute)}
+.case{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.case div{border-top:3px solid var(--maroon);padding-top:14px}
+.case b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon);margin-bottom:6px}
+.case p{font-size:15.5px;color:var(--mute)}
+
 /* quote */
 .quote{background:var(--sand);color:#171310}
 .quote .kick{color:#671c1c}
-.quote blockquote{margin:0;font-size:clamp(23px,3.2vw,36px);line-height:1.25;font-weight:700;max-width:28ch}
-.quote .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;max-width:900px;font-size:16px}
-.quote cite{display:block;margin-top:26px;font-style:normal;font-weight:700}
+.quote blockquote{margin:0;font-size:clamp(24px,3.4vw,40px);line-height:1.22;font-weight:700;max-width:28ch;letter-spacing:-.015em}
+.quote blockquote .it{color:#671c1c;font-size:1.08em}
+.quote .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px;max-width:900px;font-size:16px}
+.quote cite{display:block;margin-top:28px;font-style:normal;font-weight:700}
 .quote cite span{font-weight:500;color:#4a3b2f}
+
 /* about */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
-.about .pic{aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--dark)}
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px);align-items:center}
+.about .pic{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--dark)}
 .about .pic img{width:100%;height:100%;object-fit:cover}
-.about p+p{margin-top:14px}
+.about .badge{position:absolute;right:14px;bottom:14px;background:var(--bg);color:var(--ink);border-radius:16px;padding:10px 14px;font-size:13.5px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.about .badge b{display:block;font-size:22px;line-height:1.1}
 .about .body{font-size:17.5px}
-.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.about .body p+p{margin-top:14px}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
 .pts div{border-top:3px solid var(--maroon);padding-top:10px;font-size:15px;color:var(--mute)}
 .pts b{display:block;color:var(--ink);font-size:16.5px}
-/* packages */
-.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.p{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column}
-.p.pop{border:2px solid var(--maroon)}
-.p h3{font-size:20px;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
-.tag{background:var(--maroon);color:var(--onm);border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;letter-spacing:0}
-.price{font-size:42px;font-weight:800;letter-spacing:-.02em;margin:14px 0 0;line-height:1}
-.price small{font-size:15px;font-weight:500;color:var(--mute);letter-spacing:0}
-.once{color:var(--mute);font-size:14px;margin:6px 0 16px}
-.p ul{margin:0;padding-left:18px;font-size:15px}.p li{padding:3px 0}
-.p .plus{font-weight:700;list-style:none;margin-left:-18px}
-.extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-.x{border:1px solid var(--line);border-radius:18px;padding:22px}
-.x b{font-size:17px}.x .price{font-size:30px;margin:8px 0 6px}.x p{color:var(--mute);font-size:15px}
-.terms{margin-top:18px;color:var(--mute);font-size:14.5px}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.st i{font-style:normal;font-weight:800;color:var(--maroon);font-size:14px}
-.st b{display:block;font-size:18px;margin:6px 0 4px}.st p{color:var(--mute);font-size:15px}
-/* standards */
-.std{background:var(--dark);color:#f1e8de}
-.std .kick{color:var(--sand)}
-.std .lead{color:#b9a896}
-.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 28px;max-width:980px}
-.rules div{border-left:3px solid var(--sand);padding:2px 0 2px 14px;font-size:16.5px;font-weight:700}
-.rules span{display:block;color:#b9a896;font-size:14.5px;font-weight:400}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;transition:transform .3s var(--ease),border-color .3s}
+.s:hover{transform:translateY(-4px);border-color:var(--sand)}
+.s .ic{width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--maroon) 12%,transparent);color:var(--maroon);display:grid;place-items:center;margin-bottom:16px}
+.s .ic svg{width:22px;height:22px}
+.s h3{font-size:19px;margin-bottom:6px;letter-spacing:-.01em}
+.s p{color:var(--mute);font-size:15px}
+.svc-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:26px;color:var(--mute)}
+
 /* fit */
 .fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.fit>div{border-radius:18px;padding:26px 24px;border:1px solid var(--line);background:var(--card)}
+.fit>div{border-radius:20px;padding:28px 26px;border:1px solid var(--line);background:var(--card)}
 .fit>div.no{background:none}
 .fit h3{font-size:20px;margin-bottom:12px}
 .fit ul{margin:0;padding:0;list-style:none;font-size:16px}
-.fit li{padding:7px 0 7px 30px;position:relative;border-top:1px solid var(--line)}
+.fit li{padding:8px 0 8px 30px;position:relative;border-top:1px solid var(--line)}
 .fit li:first-child{border-top:0}
-.fit li::before{position:absolute;left:0;top:7px;font-weight:800}
+.fit li::before{position:absolute;left:0;top:8px;font-weight:800}
 .fit .yes li::before{content:"✓";color:var(--maroon)}
 .fit .no li::before{content:"✕";color:var(--mute)}
-/* case */
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:34px}
-.case div{border-top:3px solid var(--maroon);padding-top:12px}
-.case b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);margin-bottom:6px}
-.case p{font-size:15.5px;color:var(--mute)}
-@media(max-width:700px){.fit,.case{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.st{position:relative;padding:26px 22px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.st i{font-style:normal;font-family:"Instrument Serif",Georgia,serif;font-size:46px;line-height:1;color:var(--maroon)}
+.st b{display:block;font-size:18px;margin:10px 0 4px}.st p{color:var(--mute);font-size:15px}
+
+/* standards */
+.std{background:var(--dark);color:#f1e8de}
+.std .kick{color:var(--sand)}
+.std .it{color:var(--sand)}
+.std .lead{color:#b9a896}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rules div{border:1px solid #2c241d;border-radius:18px;padding:20px;font-size:16.5px;font-weight:700;transition:border-color .3s,background .3s}
+.rules div:hover{border-color:var(--sand);background:#1d1814}
+.rules span{display:block;color:#b9a896;font-size:14.5px;font-weight:400;margin-top:4px}
+
 /* faq */
-.faq{max-width:820px}
+.faqw{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:18px 34px 18px 0;font-weight:700;font-size:17.5px;position:relative}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;font-size:17.5px;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:24px;font-weight:500;color:var(--maroon)}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--mute);padding:0 0 18px;max-width:65ch}
-/* final cta */
-.end{background:var(--maroon);color:var(--onm);border-radius:24px;padding:clamp(28px,5vw,56px)}
-.end h2{max-width:18ch}
-.end p{opacity:.85;max-width:56ch;margin-bottom:24px;font-size:17.5px}
-.end .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:26px;font-weight:400;color:var(--maroon);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mute);padding:0 0 20px;max-width:62ch;animation:fd .4s var(--ease)}
+@keyframes fd{from{opacity:0;transform:translateY(-6px)}}
+
+/* end */
+.end{position:relative;overflow:hidden;background:var(--maroon);color:var(--onm);border-radius:28px;padding:clamp(32px,6vw,72px)}
+.end::after{content:"";position:absolute;width:420px;height:420px;right:-120px;bottom:-200px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent)}
+.end h2{max-width:16ch;position:relative}
+.end h2 .it{color:inherit}
+.end p{opacity:.85;max-width:54ch;margin-bottom:28px;font-size:17.5px;position:relative}
+.end .ctas{display:flex;flex-wrap:wrap;gap:12px;position:relative}
 .end .btn{background:var(--onm);color:var(--maroon)}
 .end .btn.ghost{background:none;color:var(--onm)}
-footer{color:var(--mute);font-size:14px}
+footer{color:var(--mute);font-size:14px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))!important}
 footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
-@media(max-width:900px){.hero .grid,.about{grid-template-columns:1fr}.stack{justify-self:center;height:min(460px,110vw)}.vids{grid-template-columns:repeat(2,minmax(0,1fr))}.pk{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rules{grid-template-columns:repeat(2,minmax(0,1fr))}.ticker{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}nav .links{display:none}.about .pic{max-width:300px;aspect-ratio:1}}
-@media(max-width:560px){.extras,.rules,.steps,.quote .more,.pts{grid-template-columns:1fr}.vids{gap:12px}}
+
+/* tablet */
+@media(max-width:960px){
+ nav .links{display:none}
+ .hero .grid,.about,.faqw{grid-template-columns:1fr}
+ .stack{justify-self:center;height:min(480px,112vw);max-width:400px}
+ .vids{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rules{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ticker{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}
+ .about .pic{max-width:340px;aspect-ratio:1}
+}
+/* phone */
+@media(max-width:600px){
+ body{font-size:16px}
+ nav .in{height:60px}
+ nav .btn{min-height:38px;padding:0 14px;font-size:14px}
+ .hero{padding-top:calc(92px + env(safe-area-inset-top,0px))}
+ .hero .ctas .btn{flex:1 1 auto}
+ .vids{gap:10px}.v .cap b{font-size:15px}.v .views{font-size:12px}
+ .nums{gap:10px}.num{padding:20px 12px}
+ .svc,.fit,.steps,.rules,.case,.quote .more,.pts{grid-template-columns:1fr}
+ .end .ctas .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .js .rv{opacity:1;transform:none;transition:none}
+ .phone.a,.phone.b,.mq .track,.pill i{animation:none}
+}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<nav><div class="in">
+<nav id="nav"><div class="in">
   <a class="logo" href="#top"><img src="logo.png" alt="" width="34" height="34">Sinoor Studios</a>
-  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#plans">Plans</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#faq">FAQ</a></div>
   <a class="btn" href="#contact">Get in touch</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="in">
   <div class="grid">
     <div>
-      <h1>TikTok videos that bring customers to <em>halal restaurants</em></h1>
-      <p class="sub">We plan, film, edit and post short videos for halal restaurants and Muslim-owned businesses in Birmingham and London. Made by a Chinese Muslim creator, with no music and nothing that compromises your deen.</p>
-      <div class="ctas"><a class="btn" href="#contact">Get a free audit</a><a class="btn ghost" href="#work">See the work</a></div>
+      <div class="pill rv"><i></i>Filming in Birmingham and London</div>
+      <h1 class="rv" style="--d:.08s">TikToks that fill <span class="it">halal</span> restaurants</h1>
+      <p class="sub rv" style="--d:.16s">We plan, film, edit and post short videos for halal restaurants and Muslim-owned businesses. Made by a Chinese Muslim creator, with no music and nothing that compromises your deen.</p>
+      <div class="ctas rv" style="--d:.24s"><a class="btn" href="#contact">Get a free audit <span class="ar">→</span></a><a class="btn ghost" href="#work">See the work</a></div>
     </div>
-    <div class="stack" aria-hidden="true">
-      <a href="https://www.tiktok.com/@chinese.khalid/video/7703676867664186626" tabindex="-1" target="_blank" rel="noopener"><img src="work/smokin-wok.jpg" alt=""><span>88K views</span></a>
-      <a href="https://www.tiktok.com/@chinese.khalid/video/7627208303499808023" tabindex="-1" target="_blank" rel="noopener"><img src="work/gansu.jpg" alt=""><span>653K views</span></a>
+    <div class="stack rv" style="--d:.2s" aria-hidden="true">
+      <a class="phone a" href="https://www.tiktok.com/@chinese.khalid/video/7703676867664186626" tabindex="-1" target="_blank" rel="noopener"><video data-src="work/smokin-wok.mp4" poster="work/smokin-wok.jpg" muted loop playsinline preload="none"></video><span>88K views</span></a>
+      <a class="phone b" href="https://www.tiktok.com/@chinese.khalid/video/7627208303499808023" tabindex="-1" target="_blank" rel="noopener"><video data-src="work/gansu.mp4" poster="work/gansu.jpg" muted loop playsinline preload="none"></video><span>653K views</span></a>
     </div>
   </div>
   <div class="ticker">
-    <div><b>832K</b><span>views across 5 restaurant videos</span></div>
-    <div><b>653K</b><span>views on one video for Gansu</span></div>
-    <div><b>27K+</b><span>TikTok followers on @chinese.khalid</span></div>
-    <div><b>5M+</b><span>views across the @chinese.khalid page</span></div>
+    <div class="rv"><b data-n="832" data-s="K">832K</b><span>views across 5 restaurant videos</span></div>
+    <div class="rv" style="--d:.08s"><b data-n="653" data-s="K">653K</b><span>views on one video for Gansu</span></div>
+    <div class="rv" style="--d:.16s"><b data-n="27" data-s="K+">27K+</b><span>TikTok followers on @chinese.khalid</span></div>
+    <div class="rv" style="--d:.24s"><b data-n="5" data-s="M+">5M+</b><span>views across the @chinese.khalid page</span></div>
   </div>
 </div></header>
 
+<div class="mq" aria-hidden="true"><div class="track" id="mq"></div></div>
+
 <section class="band" id="work"><div class="in">
-  <div class="kick">01 <i>/</i> The work</div>
-  <h2>832K views on 5 restaurant videos</h2>
-  <p class="lead">Each one filmed on site, with the owners and the food front and centre. Tap a video to watch it on TikTok.</p>
+  <p class="kick rv">The work</p>
+  <h2 class="rv">832K views on <span class="it">5 restaurant</span> videos</h2>
+  <p class="lead rv">Each one filmed on site, with the owners and the food front and centre. Tap a video to watch it on TikTok.</p>
   <div class="vids" id="vids"></div>
-  <div class="names" id="names"></div>
   <div class="case">
-    <div><b>Gansu, before</b><p>A halal Chinese restaurant in Bethnal Green, with great food and a loyal local crowd, but little reach outside its own circles.</p></div>
-    <div><b>What we did</b><p>One visit: filmed the dishes, the chefs and the story behind the place, and posted it on @chinese.khalid.</p></div>
-    <div><b>What happened</b><p>653K views across TikTok and Instagram. The owner told us the restaurant was exceptionally busy for 7–10 days after.</p></div>
+    <div class="rv"><b>Gansu, before</b><p>A halal Chinese restaurant in Bethnal Green, with great food and a loyal local crowd, but little reach outside its own circles.</p></div>
+    <div class="rv" style="--d:.08s"><b>What we did</b><p>One visit: filmed the dishes, the chefs and the story behind the place, and posted it on @chinese.khalid.</p></div>
+    <div class="rv" style="--d:.16s"><b>What happened</b><p>653K views across TikTok and Instagram. The owner told us the restaurant was exceptionally busy for 7–10 days after.</p></div>
   </div>
-  <p class="note">Gansu didn't count orders at the time, so these are the owner's own words, not sales figures. That's why every plan now comes with a way to track results.</p>
-  <p class="note">Views are TikTok and Instagram combined, on the @chinese.khalid accounts, as of December 2026, rounded down.</p>
+  <p class="note">Gansu didn't count orders at the time, so these are the owner's own words, not sales figures. That's why every job now comes with a way to track results. Views are TikTok and Instagram combined, on the @chinese.khalid accounts, as of December 2026, rounded down.</p>
 </div></section>
 
 <section class="band quote"><div class="in">
-  <div class="kick">02 <i>/</i> What owners say</div>
-  <blockquote>“From the day after your video was posted… we began seeing a significant increase in in-store sales and a noticeable influx of customers coming through our doors.”</blockquote>
+  <p class="kick rv">What owners say</p>
+  <blockquote class="rv">“From the day after your video was posted… we began seeing a <span class="it">significant increase</span> in in-store sales and a noticeable influx of customers coming through our doors.”</blockquote>
   <div class="more">
-    <p>“This continued for approximately 7–10 days, during which the restaurant was exceptionally busy… It wasn't simply a food review; it gave viewers a genuine insight into who we are, what we offer and what makes Gansu different.”</p>
-    <p>“Your perspective as a convert… brought an additional level of credibility and authenticity to the content.”</p>
+    <p class="rv">“This continued for approximately 7–10 days, during which the restaurant was exceptionally busy… It wasn't simply a food review; it gave viewers a genuine insight into who we are, what we offer and what makes Gansu different.”</p>
+    <p class="rv" style="--d:.08s">“Your perspective as a convert… brought an additional level of credibility and authenticity to the content.”</p>
   </div>
-  <cite>Hassan <span>· management and ownership, Gansu (halal Chinese), Bethnal Green</span></cite>
+  <cite class="rv">Hassan <span>· management and ownership, Gansu (halal Chinese), Bethnal Green</span></cite>
 </div></section>
 
-<section class="band" id="about"><div class="in about">
-  <div class="pic"><img src="work/noodle-inn.jpg" alt="Khalid, founder of Sinoor Studios, filming at Noodle Inn" loading="lazy"></div>
+<section class="band" id="numbers"><div class="in">
+  <p class="kick rv">By the numbers</p>
+  <h2 class="rv">Who's <span class="it">watching</span></h2>
+  <p class="lead rv">The audience your business gets put in front of: Muslims who love good halal food.</p>
+  <div class="nums">
+    <div class="num rv"><b data-n="5" data-s="M+">5<em>M+</em></b><strong>TikTok views</strong><small>Across the whole page</small></div>
+    <div class="num rv" style="--d:.06s"><b data-n="1.5" data-s="M">1.5<em>M</em></b><strong>Top video</strong><small>Most-viewed TikTok</small></div>
+    <div class="num rv" style="--d:.12s"><b data-n="27" data-s="K+">27<em>K+</em></b><strong>TikTok followers</strong><small>@chinese.khalid</small></div>
+    <div class="num rv" style="--d:.18s"><b data-n="6.3" data-s="K">6.3<em>K</em></b><strong>Instagram followers</strong><small>@chinese.khalid</small></div>
+    <div class="num rv"><b data-n="832" data-s="K">832<em>K</em></b><strong>Restaurant views</strong><small>5 videos, TikTok + Instagram</small></div>
+    <div class="num rv" style="--d:.06s"><b data-n="492" data-s="K">492<em>K</em></b><strong>Best food video</strong><small>Gansu, on TikTok alone</small></div>
+    <div class="num rv" style="--d:.12s"><b data-n="5" data-s="">5</b><strong>Restaurants filmed</strong><small>London and Birmingham</small></div>
+    <div class="num rv" style="--d:.18s"><b data-n="0" data-s="">0</b><strong>Music tracks used</strong><small>Halal audio only</small></div>
+  </div>
+</div></section>
+
+<section class="band" id="about" style="padding-top:0"><div class="in about">
+  <div class="pic rv"><img src="work/noodle-inn.jpg" alt="Khalid, founder of Sinoor Studios, filming at Noodle Inn" loading="lazy"><div class="badge"><b>Khalid</b>Founder, on camera</div></div>
   <div>
-    <div class="kick">03 <i>/</i> Who's behind it</div>
-    <h2>Hi, I'm Khalid</h2>
-    <div class="body">
+    <p class="kick rv">Who's behind it</p>
+    <h2 class="rv">A creator driven by <span class="it">deen</span> and good food</h2>
+    <div class="body rv">
       <p>I'm a Chinese Muslim revert from Birmingham. I started posting about my deen on TikTok, and it grew into a page of 27K+ followers. Then I started filming at halal restaurants, and owners started asking me to film for them.</p>
       <p>Sinoor Studios is that, done properly for your business: I come to you, film the food and the people behind it, and handle the editing and posting. I'm on camera when it helps, and I know what a Muslim audience wants to see, because I'm part of it.</p>
     </div>
-    <div class="pts">
+    <div class="pts rv">
       <div><b>On camera</b>A real face your customers trust</div>
       <div><b>Halal first</b>Your values decide what we post</div>
       <div><b>One visit</b>A filming day a month, we do the rest</div>
@@ -222,19 +305,27 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
   </div>
 </div></section>
 
+<section class="band" id="services" style="padding-top:0"><div class="in">
+  <p class="kick rv">What we do</p>
+  <h2 class="rv">Everything your socials <span class="it">need</span></h2>
+  <p class="lead rv">Pick what fits. Most restaurants start with monthly content and add the rest as they grow.</p>
+  <div class="svc" id="svc"></div>
+  <div class="svc-cta rv"><a class="btn" href="#contact">Ask for the full plan <span class="ar">→</span></a><span>We'll send you the packages that fit your business.</span></div>
+</div></section>
+
 <section class="band" style="padding-top:0"><div class="in">
-  <div class="kick">04 <i>/</i> Is this for you?</div>
-  <h2>Who we work with</h2>
-  <p class="lead">We keep our client list small so each business gets proper attention. This is who we're best for.</p>
+  <p class="kick rv">Is this for you?</p>
+  <h2 class="rv">Who we <span class="it">work</span> with</h2>
+  <p class="lead rv">We keep our client list small so each business gets proper attention. This is who we're best for.</p>
   <div class="fit">
-    <div class="yes"><h3>A good fit</h3><ul>
+    <div class="yes rv"><h3>A good fit</h3><ul>
       <li>Halal restaurants, takeaways, cafés and dessert shops</li>
       <li>Muslim-owned businesses with a place customers walk into</li>
       <li>Owners proud of their food who want more people to know about it</li>
       <li>Too busy to film and edit, but happy to give us one day a month</li>
       <li>Want real customers through the door, not just views</li>
     </ul></div>
-    <div class="no"><h3>Not a fit</h3><ul>
+    <div class="no rv" style="--d:.08s"><h3>Not a fit</h3><ul>
       <li>Wanting music, clickbait or fake hype in your videos</li>
       <li>Fake reviews, paid-for comments or made-up offers</li>
       <li>Expecting to go viral overnight from a single video</li>
@@ -243,44 +334,35 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
   </div>
 </div></section>
 
-<section class="band" id="plans" style="padding-top:0"><div class="in">
-  <div class="kick">05 <i>/</i> Plans and prices</div>
-  <h2>Monthly plans</h2>
-  <p class="lead">One filming day a month, a month of edited videos, and everything below. Book 3 months and each month costs £50–£100 less, or try any plan for a single month first.</p>
-  <div class="pk" id="pk"></div>
-  <div class="extras">
-    <div class="x"><b>Sinoor Feature</b><div class="price">£400</div><p>One video about your business on the @chinese.khalid TikTok and Instagram.</p></div>
-    <div class="x"><b>Get found on Google</b><div class="price">£550</div><p>Google profile fully set up, photos, a phone-friendly menu with QR code, and a review system that asks every customer.</p></div>
-  </div>
-  <p class="terms"><b>Where:</b> Birmingham and nearby. <b>London:</b> same prices, plus travel, agreed upfront. Prices are fixed when you book: no hidden fees, no late charges.</p>
-</div></section>
-
 <section class="band" style="padding-top:0"><div class="in">
-  <div class="kick">06 <i>/</i> How it works</div>
-  <h2>Simple for you</h2>
-  <p class="lead">One visit a month, and we handle the rest.</p>
+  <p class="kick rv">How it works</p>
+  <h2 class="rv">Simple <span class="it">for you</span></h2>
+  <p class="lead rv">One visit a month, and we handle the rest.</p>
   <div class="steps" id="steps"></div>
 </div></section>
 
 <section class="band std"><div class="in">
-  <div class="kick">07 <i>/</i> Our standards</div>
-  <h2>Growth that never asks you to compromise</h2>
-  <p class="lead">Written down, so you know exactly what you're getting.</p>
+  <p class="kick rv">Our standards</p>
+  <h2 class="rv">Growth that never asks you to <span class="it">compromise</span></h2>
+  <p class="lead rv">Written down, so you know exactly what you're getting.</p>
   <div class="rules" id="rules"></div>
 </div></section>
 
-<section class="band" id="faq"><div class="in">
-  <div class="kick">08 <i>/</i> Questions</div>
-  <h2>Before you message</h2>
-  <div class="faq" id="faqs"></div>
+<section class="band" id="faq"><div class="in faqw">
+  <div>
+    <p class="kick rv">Questions</p>
+    <h2 class="rv">Before you <span class="it">message</span></h2>
+    <p class="lead rv">Anything else, just ask. We reply on Instagram and TikTok.</p>
+  </div>
+  <div class="faq rv" id="faqs"></div>
 </div></section>
 
 <section class="band" id="contact" style="padding-top:0"><div class="in">
-  <div class="end">
-    <h2>Want more customers through the door?</h2>
-    <p>Send us a message and ask for a free audit: a quick look at your TikTok, Instagram and Google profile, with 3 fixes you can make straight away. No obligation.</p>
+  <div class="end rv">
+    <h2>Want more customers through the <span class="it">door?</span></h2>
+    <p>Message us and ask for a free audit: a quick look at your TikTok, Instagram and Google profile, with 3 fixes you can make straight away. No obligation.</p>
     <div class="ctas">
-      <a class="btn" href="https://www.instagram.com/sinoorstudios/" target="_blank" rel="noopener">Message on Instagram</a>
+      <a class="btn" href="https://www.instagram.com/sinoorstudios/" target="_blank" rel="noopener">Message on Instagram <span class="ar">→</span></a>
       <a class="btn ghost" href="https://www.tiktok.com/@sinoorstudios" target="_blank" rel="noopener">TikTok @sinoorstudios</a>
     </div>
   </div>
@@ -293,32 +375,52 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
 
 <script>
 {
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tt=id=>'https://www.tiktok.com/@chinese.khalid/video/'+id;
-const V=[['Gansu','Halal Chinese · Bethnal Green, London','gansu','7627208303499808023','653K'],['Smokin Wok','Whitechapel, London','smokin-wok','7703676867664186626','88K'],['Noodle Inn','Angel, London','noodle-inn','7714011992918428930','43K'],['The Malaya Classic','Chinatown, Birmingham','malaya','7713688840308854038','35K']];
-document.getElementById('vids').innerHTML=V.map(([n,w,f,id,v])=>`<a class="v" href="${tt(id)}" target="_blank" rel="noopener"><div class="th"><img src="work/${f}.jpg" alt="Video for ${n}" loading="lazy" width="540" height="960"><span class="views">${v} views</span><span class="play"></span></div><b>${n}</b><small>${w}</small></a>`).join('');
-const N=[['Gansu','London'],['Smokin Wok','London'],['Noodle Inn','London'],['The Malaya Classic','Birmingham'],['Best Broasted','London']];
-document.getElementById('names').innerHTML='<span><small>Filmed for:</small></span>'+N.map(([a,b])=>`<span>${a} <small>· ${b}</small></span>`).join('');
 
-const P=[
- {n:'Signature',m:1100,o:1200,items:['Everything in Growth','A Sinoor Feature on @chinese.khalid','We run your offer campaign and report how many used the code','Other halal-aligned creators featuring you (their fees agreed upfront)']},
- {n:'Growth',m:750,o:800,pop:1,items:['Everything in Essentials','We post everything for you for the month','Google profile tune-up with filming-day photos','Window, table and social posters','One offer campaign with a trackable code']},
- {n:'Essentials',m:550,o:600,items:['A filming day at your place (3–5 hours)','15–20 edited videos for TikTok and Instagram','Story posts from the filming day','TikTok and Instagram makeover: bio, highlights, pinned posts','Captions, hashtags and a posting schedule (you post)']}];
-document.getElementById('pk').innerHTML=P.map(p=>`<div class="p${p.pop?' pop':''}"><h3>${p.n}${p.pop?'<span class="tag">Most popular</span>':''}</h3><div class="price">£${p.m.toLocaleString('en-GB')}<small> / month</small></div><div class="once">on a 3-month plan · £${p.o.toLocaleString('en-GB')} for a single month</div><ul>${p.items.map((x,i)=>`<li${i===0&&x.startsWith('Everything')?' class="plus"':''}>${x}</li>`).join('')}</ul></div>`).join('');
+const V=[['Gansu','Bethnal Green, London','gansu','7627208303499808023','653K'],['Smokin Wok','Whitechapel, London','smokin-wok','7703676867664186626','88K'],['Noodle Inn','Angel, London','noodle-inn','7714011992918428930','43K'],['The Malaya Classic','Chinatown, Birmingham','malaya','7713688840308854038','35K']];
+$('vids').innerHTML=V.map(([n,w,f,id,v],i)=>`<a class="v rv" style="--d:${i*.08}s" href="${tt(id)}" target="_blank" rel="noopener" aria-label="Watch the ${n} video on TikTok, ${v} views"><div class="th"><video data-src="work/${f}.mp4" poster="work/${f}.jpg" muted loop playsinline preload="none"></video><span class="views">${v} views</span><div class="cap"><small>${w}</small><b>${n}</b></div></div></a>`).join('');
 
-const S=[['Free audit','A quick look at your socials and Google, with 3 fixes.'],['Plan','Scripts and a content plan built around your best sellers.'],['Filming day','We film at your place, with Khalid on camera when it helps.'],['Edit and post','A month of videos, edited and scheduled.']];
-document.getElementById('steps').innerHTML=S.map(([a,b],i)=>`<div class="st"><i>0${i+1}</i><b>${a}</b><p>${b}</p></div>`).join('');
+const M=['Gansu','Smokin Wok','Noodle Inn','The Malaya Classic','Best Broasted','No music','Halal first','Filmed on site','Birmingham','London'];
+const row=M.map(x=>`<span>${x}</span>`).join('');$('mq').innerHTML=row+row;
+
+const ic={cam:'<path d="M3 7h11v10H3zM14 10l7-4v12l-7-4"/>',post:'<path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/>',pin:'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',tag:'<path d="M3 12V3h9l9 9-9 9zM7.5 7.5h.01"/>',ppl:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.4 2.6 4 5.2"/>'};
+const S=[['cam','Monthly content','A filming day at your place and 15–20 edited videos for TikTok and Instagram, plus story posts.'],['post','Posting and management','We post for you all month and give your profiles a makeover: bio, highlights, pinned posts.'],['star','Sinoor Feature','A video about your business on @chinese.khalid, in front of 27K+ followers.'],['pin','Get found on Google','Google profile set up properly, fresh photos, a phone-friendly menu with QR code.'],['tag','Offer campaigns','An offer with a trackable code, so you can see exactly who came from the videos.'],['ppl','Creator collabs','Other halal-aligned creators featuring your business, arranged and managed by us.']];
+$('svc').innerHTML=S.map(([k,a,b],i)=>`<div class="s rv" style="--d:${(i%3)*.08}s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg></div><h3>${a}</h3><p>${b}</p></div>`).join('');
+
+const ST=[['Free audit','A quick look at your socials and Google, with 3 fixes.'],['Plan','Scripts and a content plan built around your best sellers.'],['Filming day','We film at your place, with Khalid on camera when it helps.'],['Edit and post','A month of videos, edited and scheduled.']];
+$('steps').innerHTML=ST.map(([a,b],i)=>`<div class="st rv" style="--d:${i*.08}s"><i>0${i+1}</i><b>${a}</b><p>${b}</p></div>`).join('');
 
 const Q=[['No music','Vocal-free, halal audio only'],['No clickbait or exaggeration','We say what’s true about your food'],['Honest halal labels','“Fully halal” only when it is'],['Nothing haram','No alcohol, no un-Islamic content'],['Results you can track','A code or offer so you can see who came from the videos'],['Your deen first','Growth that never asks you to compromise']];
-document.getElementById('rules').innerHTML=Q.map(([a,b])=>`<div>${a}<span>${b}</span></div>`).join('');
+$('rules').innerHTML=Q.map(([a,b],i)=>`<div class="rv" style="--d:${(i%3)*.08}s">${a}<span>${b}</span></div>`).join('');
 
 const F=[
- ['Where do you work?','Birmingham and nearby, and London. London is the same price plus travel, which we agree before we start.'],
- ['What do I need to do?','Give us one filming day a month (3–5 hours) and tell us what you want to sell more of. We plan, film, edit and, on Growth and Signature, post everything.'],
+ ['Where do you work?','Birmingham and nearby, and London. For London we agree travel before we start, so there are no surprises.'],
+ ['How much does it cost?','It depends on what you need. Message us and we’ll send you the full plan with packages and prices. The price is fixed when you book: no hidden fees, no late charges.'],
+ ['What do I need to do?','Give us one filming day a month (3–5 hours) and tell us what you want to sell more of. We plan, film, edit and can post everything for you.'],
  ['How will I know it worked?','We set up a simple way to track it, like a code customers mention at the till, so you can see who came from the videos rather than guessing.'],
  ['Do you use music?','No. We use vocal-free, halal audio and voiceovers only.'],
- ['Do I have to sign up for 3 months?','No. You can try any plan for a single month. The 3-month plan is just cheaper per month, and the price is fixed when you book.'],
- ['Can you post on your own TikTok too?','Yes, that is the Sinoor Feature (£400), or it comes included in Signature.']];
-document.getElementById('faqs').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+ ['Do I have to sign up for months?','No. You can start with a single month and see how it goes.'],
+ ['Can you post on your own TikTok too?','Yes, that’s a Sinoor Feature: a video about your business on @chinese.khalid.']];
+$('faqs').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* nav background on scroll */
+const nav=$('nav');const sc=()=>nav.classList.toggle('solid',scrollY>30);sc();addEventListener('scroll',sc,{passive:true});
+
+/* count up */
+const count=el=>{const n=parseFloat(el.dataset.n),s=el.dataset.s||'',dec=String(el.dataset.n).includes('.')?1:0,em=el.querySelector('em');if(reduce||!n)return;const t0=performance.now(),dur=1400;const f=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3),v=(n*e).toFixed(dec);el.innerHTML=em?`${v}<em>${s}</em>`:v+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+
+/* reveal + counters */
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('on');t.querySelectorAll('[data-n]').forEach(count);if(t.matches('[data-n]'))count(t);io.unobserve(t)}),{rootMargin:'0px 0px -8% 0px',threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  /* videos: load and play only when on screen */
+  if(!reduce){
+    const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src){v.src=v.dataset.src}v.play().catch(()=>{})}else if(v.src){v.pause()}}),{threshold:.25});
+    document.querySelectorAll('video[data-src]').forEach(v=>vo.observe(v));
+  }
+}else{document.querySelectorAll('.rv').forEach(el=>el.classList.add('on'))}
 }
 </script>
 </body>
