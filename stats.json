@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-17",
+ "tiktok": {"followers": 27000, "likes": 805700, "views_min": 5000000, "top_video": 1500000},
+ "videos": {
+  "gansu": {"id": "7627208303499808023", "tiktok": 492100, "instagram": 161000},
+  "smokin": {"id": "7703676867664186626", "tiktok": 64200, "instagram": 24000},
+  "noodle": {"id": "7714011992918428930", "tiktok": 36500, "instagram": 6700},
+  "malaya": {"id": "7713688840308854038", "tiktok": 23900, "instagram": 11600}
+ },
+ "manual": {"instagram_followers": 6300, "best_broasted_total": 12018,
+  "_note": "Instagram numbers can't be read automatically. Update these by hand when Khalid gives new ones. Video 'instagram' values = combined media-kit total minus TikTok on 17 Dec 2026."}
+}
