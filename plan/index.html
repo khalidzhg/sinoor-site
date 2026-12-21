@@ -176,10 +176,10 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
   <p class="sub rv" style="--d:.12s">One filming day a month, a month of edited videos, and everything that gets more people through your door. Made by a Chinese Muslim creator, with no music and nothing that compromises your deen.</p>
   <div class="ctas rv" style="--d:.18s"><a class="btn" href="#plans">See the plans <span class="ar">→</span></a><a class="btn ghost" href="#contact">Ask a question</a></div>
   <div class="ticker">
-    <div class="rv"><b data-n="832" data-s="K">832K</b><span>views across 5 restaurant videos</span></div>
+    <div class="rv"><b data-n="838" data-s="K">838K</b><span>views across 5 restaurant videos</span></div>
     <div class="rv" style="--d:.08s"><b data-n="653" data-s="K">653K</b><span>views on one video for Gansu</span></div>
     <div class="rv" style="--d:.16s"><b data-n="27" data-s="K+">27K+</b><span>TikTok followers on @chinese.khalid</span></div>
-    <div class="rv" style="--d:.24s"><b data-n="5.4" data-s="M+">5.4M+</b><span>views across the @chinese.khalid page</span></div>
+    <div class="rv" style="--d:.24s"><b data-n="5.5" data-s="M+">5.5M+</b><span>views across the @chinese.khalid page</span></div>
   </div>
 </div></header>
 
@@ -251,7 +251,7 @@ const $=id=>document.getElementById(id);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tt=id=>'https://www.tiktok.com/@chinese.khalid/video/'+id;
 
-const V=[['Gansu','gansu','7627208303499808023','653K'],['Smokin Wok','smokin-wok','7703676867664186626','88K'],['Noodle Inn','noodle-inn','7714011992918428930','43K'],['The Malaya Classic','malaya','7713688840308854038','35K']];
+const V=[['Gansu','gansu','7627208303499808023','653K'],['Smokin Wok','smokin-wok','7703676867664186626','89K'],['Noodle Inn','noodle-inn','7714011992918428930','46K'],['The Malaya Classic','malaya','7713688840308854038','36K']];
 $('strip').innerHTML=V.map(([n,f,id,v],i)=>`<a class="v rv" style="--d:${i*.08}s" href="${tt(id)}" target="_blank" rel="noopener" aria-label="Watch the ${n} video on TikTok, ${v} views"><div class="th"><video data-src="../work/${f}.mp4" poster="../work/${f}.jpg" muted loop playsinline preload="none"></video><span class="views">${v} views</span><div class="cap">${n}</div></div></a>`).join('');
 
 const P=[

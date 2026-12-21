@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "tiktok": {
-  "followers": 27000,
-  "likes": 805700,
-  "views_min": 5497952,
+  "followers": 27100,
+  "likes": 807000,
+  "views_min": 5510578,
   "top_video": 1500000
  },
  "videos": {
   "gansu": {
    "id": "7627208303499808023",
-   "tiktok": 492200,
+   "tiktok": 492800,
    "instagram": 161000
   },
   "smokin": {
    "id": "7703676867664186626",
-   "tiktok": 64300,
+   "tiktok": 65500,
    "instagram": 24000
   },
   "noodle": {
    "id": "7714011992918428930",
-   "tiktok": 36900,
+   "tiktok": 39700,
    "instagram": 6700
   },
   "malaya": {
    "id": "7713688840308854038",
-   "tiktok": 24000,
+   "tiktok": 24700,
    "instagram": 11600
   }
  },

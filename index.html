@@ -239,15 +239,15 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
       <div class="ctas rv" style="--d:.24s"><a class="btn" href="#contact">Get a free audit <span class="ar">→</span></a><a class="btn ghost" href="#work">See the work</a></div>
     </div>
     <div class="stack rv" style="--d:.2s" aria-hidden="true">
-      <a class="phone a" href="https://www.tiktok.com/@chinese.khalid/video/7703676867664186626" tabindex="-1" target="_blank" rel="noopener"><video data-src="work/smokin-wok.mp4" poster="work/smokin-wok.jpg" muted loop playsinline preload="none"></video><span>88K views</span></a>
+      <a class="phone a" href="https://www.tiktok.com/@chinese.khalid/video/7703676867664186626" tabindex="-1" target="_blank" rel="noopener"><video data-src="work/smokin-wok.mp4" poster="work/smokin-wok.jpg" muted loop playsinline preload="none"></video><span>89K views</span></a>
       <a class="phone b" href="https://www.tiktok.com/@chinese.khalid/video/7627208303499808023" tabindex="-1" target="_blank" rel="noopener"><video data-src="work/gansu.mp4" poster="work/gansu.jpg" muted loop playsinline preload="none"></video><span>653K views</span></a>
     </div>
   </div>
   <div class="ticker">
-    <div class="rv"><b data-n="832" data-s="K">832K</b><span>views across 5 restaurant videos</span></div>
+    <div class="rv"><b data-n="838" data-s="K">838K</b><span>views across 5 restaurant videos</span></div>
     <div class="rv" style="--d:.08s"><b data-n="653" data-s="K">653K</b><span>views on one video for Gansu</span></div>
     <div class="rv" style="--d:.16s"><b data-n="27" data-s="K+">27K+</b><span>TikTok followers on @chinese.khalid</span></div>
-    <div class="rv" style="--d:.24s"><b data-n="5.4" data-s="M+">5.4M+</b><span>views across the @chinese.khalid page</span></div>
+    <div class="rv" style="--d:.24s"><b data-n="5.5" data-s="M+">5.5M+</b><span>views across the @chinese.khalid page</span></div>
   </div>
 </div></header>
 
@@ -255,7 +255,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
 
 <section class="band" id="work"><div class="in">
   <p class="kick rv">The work</p>
-  <h2 class="rv">832K views on <span class="it">5 restaurant</span> videos</h2>
+  <h2 class="rv">838K views on <span class="it">5 restaurant</span> videos</h2>
   <p class="lead rv">Each one filmed on site, with the owners and the food front and centre. Tap a video to watch it on TikTok.</p>
   <div class="vids" id="vids"></div>
   <div class="case">
@@ -281,11 +281,11 @@ footer .in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-betwe
   <h2 class="rv">Who's <span class="it">watching</span></h2>
   <p class="lead rv">The audience your business gets put in front of: Muslims who love good halal food.</p>
   <div class="nums">
-    <div class="num rv"><b data-n="5.4" data-s="M+">5.4<em>M+</em></b><strong>TikTok views</strong><small>Across the whole page</small></div>
+    <div class="num rv"><b data-n="5.5" data-s="M+">5.5<em>M+</em></b><strong>TikTok views</strong><small>Across the whole page</small></div>
     <div class="num rv" style="--d:.06s"><b data-n="1.5" data-s="M">1.5<em>M</em></b><strong>Top video</strong><small>Most-viewed TikTok</small></div>
     <div class="num rv" style="--d:.12s"><b data-n="27" data-s="K+">27<em>K+</em></b><strong>TikTok followers</strong><small>@chinese.khalid</small></div>
     <div class="num rv" style="--d:.18s"><b data-n="6.3" data-s="K">6.3<em>K</em></b><strong>Instagram followers</strong><small>@chinese.khalid</small></div>
-    <div class="num rv"><b data-n="832" data-s="K">832<em>K</em></b><strong>Restaurant views</strong><small>5 videos, TikTok + Instagram</small></div>
+    <div class="num rv"><b data-n="838" data-s="K">838<em>K</em></b><strong>Restaurant views</strong><small>5 videos, TikTok + Instagram</small></div>
     <div class="num rv" style="--d:.06s"><b data-n="492" data-s="K">492<em>K</em></b><strong>Best food video</strong><small>Gansu, on TikTok alone</small></div>
     <div class="num rv" style="--d:.12s"><b data-n="5" data-s="">5</b><strong>Restaurants filmed</strong><small>London and Birmingham</small></div>
     <div class="num rv" style="--d:.18s"><b data-n="0" data-s="">0</b><strong>Music tracks used</strong><small>Halal audio only</small></div>
@@ -384,7 +384,7 @@ const $=id=>document.getElementById(id);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tt=id=>'https://www.tiktok.com/@chinese.khalid/video/'+id;
 
-const V=[['Gansu','Bethnal Green, London','gansu','7627208303499808023','653K'],['Smokin Wok','Whitechapel, London','smokin-wok','7703676867664186626','88K'],['Noodle Inn','Angel, London','noodle-inn','7714011992918428930','43K'],['The Malaya Classic','Chinatown, Birmingham','malaya','7713688840308854038','35K']];
+const V=[['Gansu','Bethnal Green, London','gansu','7627208303499808023','653K'],['Smokin Wok','Whitechapel, London','smokin-wok','7703676867664186626','89K'],['Noodle Inn','Angel, London','noodle-inn','7714011992918428930','46K'],['The Malaya Classic','Chinatown, Birmingham','malaya','7713688840308854038','36K']];
 $('vids').innerHTML=V.map(([n,w,f,id,v],i)=>`<a class="v rv" style="--d:${i*.08}s" href="${tt(id)}" target="_blank" rel="noopener" aria-label="Watch the ${n} video on TikTok, ${v} views"><div class="th"><video data-src="work/${f}.mp4" poster="work/${f}.jpg" muted loop playsinline preload="none"></video><span class="views">${v} views</span><div class="cap"><small>${w}</small><b>${n}</b></div></div></a>`).join('');
 
 const M=['Gansu','Smokin Wok','Noodle Inn','The Malaya Classic','Best Broasted','No music','Halal first','Filmed on site','Birmingham','London'];
